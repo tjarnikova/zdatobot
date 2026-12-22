@@ -1,0 +1,7 @@
+input/*
+!input/*olita*
+pdfs/*
+!pdfs/*olita*
+.DS_Store
+__pycache__/
+venv/

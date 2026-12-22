@@ -1,0 +1,4 @@
+weasyprint
+trafilatura
+pypdf
+fonttools

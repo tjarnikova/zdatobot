@@ -1,0 +1,11 @@
+name: zdatobot
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - weasyprint
+  - fonttools
+  - pip
+  - pip:
+      - trafilatura
+      - pypdf
