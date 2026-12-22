@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo-dark.png">
+    <img src="logo.png" alt="zdatobot robot logo" width="120">
+  </picture>
+</p>
+
 # zdatobot
 
 Sometime this year I realized that a lot of what I want to read in my spare time is longform articles from the World Wide Web, but that reading them on a phone or even a laptop is, for me, often a way to feel overwhelmed and attention-scattered. I want to be intentional about what I read and not click from page to page while being advertised to. I want to use my smartphone only occasionally as a utility. I want to visit the Internet but not live there.
